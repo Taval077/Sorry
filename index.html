@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma carta para você</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene" aria-label="Carta de desculpas">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <section class="mail-stage" aria-live="polite">
+      <p class="pretitle">tem uma coisinha aqui...</p>
+
+      <div class="envelope-wrap" id="envelopeWrap">
+        <article class="letter" id="letter" aria-hidden="true">
+          <div class="letter-paper">
+            <header class="letter-header">
+              <span class="letter-date">Hoje</span>
+              <h1>Me desculpa?</h1>
+            </header>
+
+            <div class="letter-copy">
+              <p>É eu sei, você tá brava, decepcionada, então vou me esforçar para corrigir!</p>
+              <p>
+                Eu já te disse isso uma vez, mas vou deixar claro para os 195 países que existem no
+                mundo, eu gosto de você, do seu jeito, sua risada, seus olhos, seu sorriso, seu humor
+                kkk, não é mistério que eu agradeço todo dia por aquele ônibus estar lotado e eu ter
+                sentado com você.
+              </p>
+              <p>
+                Eu me afeiçoei a você, a cada nova descoberta me mostra que não somos tão estranhos
+                assim, é como se te conhecesse a anos.
+              </p>
+              <p>
+                Eu sei que devido as circunstâncias eu posso não ter dado a atenção que você merecia,
+                ou pelo menos ter te avisado o que estava acontecendo, foi um erro meu, reconheço isso,
+                mas não quero que esse deslize tão trivial resulte no fim.
+              </p>
+              <p>
+                Quero acima de tudo continuar com você, então por mais egoísta que possa soar eu digo:
+                "Gabriela de Freitas Assis, quero te ver de novooo!"
+              </p>
+              <p>Nem que eu tenha que pedir para você todo dia kkkk, vou ter que dedicar em, não tem jeito:</p>
+              <p class="poem">..</p>
+              <p class="poem">Por isso eu juro que</p>
+              <p class="poem">Eu deixaria tudo se você ficasse</p>
+              <p class="poem">Meus sonhos, meu passado, minha religião</p>
+              <p class="poem">Depois de tudo, estás fugindo dos meus braços</p>
+              <p class="poem">Deixando o silêncio desta solidão</p>
+              <p class="poem">..</p>
+              <p>
+                Mas sério gosto muito de você para deixar que algo assim faça tudo acabar, tô esperando
+                sua mensagem!
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <button class="seal" id="sealButton" type="button" aria-label="Abrir a carta">
+          <span class="seal-shine"></span>
+          <span class="seal-mark">abrir</span>
+        </button>
+
+        <div class="envelope" aria-hidden="true">
+          <div class="envelope-back"></div>
+          <div class="flap flap-top"></div>
+          <div class="flap flap-left"></div>
+          <div class="flap flap-right"></div>
+          <div class="envelope-front"></div>
+        </div>
+      </div>
+
+      <button class="reset-button" id="resetButton" type="button">fechar de novo</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
